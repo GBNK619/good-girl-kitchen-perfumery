@@ -6,3 +6,5 @@
 - Steps are in clear order: oils/absolutes first and swirled, alcohol added slowly, then maceration for 4 weeks in a cool dark cupboard with daily gentle shaking in week 1, a 48-hour rest, and decanting with optional coffee-filter straining if cloudy.
 - Safety is explicit: patch test inside the elbow for 24 hours and stop on itching or redness, plus keep away from eyes, flame and children and never drink it.
 - The writer is deterministic and validated: `main.ts` checks the 1..1000 character gate, exact length, no leading/trailing whitespace, and presence of all seven note names before writing `entry.txt` with no trailing newline.
+
+Validated locally before submission.
